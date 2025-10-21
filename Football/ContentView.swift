@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
             
-            Text("What is football to you?")
+            Text("What is football to you??")
                 .font(.largeTitle)
                 .fontWeight(.thin)
                 .foregroundStyle(.green)
